@@ -9,6 +9,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() {dataLayer.push(arguments);}
   CookieConsent.gtag = gtag;
+  consent_settings.ad_user_data = 'denied';
+  consent_settings.ad_personalization = 'denied';
   if (Object.keys(consent_settings).length > 0) gtag("consent", "default", consent_settings);
   if (Object.keys(default_configs).length > 0) gtag("set", default_configs);
 </script>
@@ -20,5 +22,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() {dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', '{{ site.data.owner[lng].google_analytics_id }}');
+  gtag('config', '{{ site.data.owner[lng].google_analytics_id }}', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
 </script>
