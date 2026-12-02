@@ -27,3 +27,14 @@
     allow_ad_personalization_signals: false
   });
 </script>
+
+<script>
+  // Track the print-button click, not successful PDF creation.
+  document.addEventListener('click', function (event) {
+    var button = event.target.closest('[data-analytics-event]');
+    if (!button) return;
+    var eventName = button.getAttribute('data-analytics-event');
+    if (eventName !== 'resume_pdf_click' && eventName !== 'portfolio_pdf_click') return;
+    gtag('event', eventName, { transport_type: 'beacon' });
+  }, true);
+</script>

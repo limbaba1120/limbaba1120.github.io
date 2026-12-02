@@ -41,7 +41,7 @@ layout: default
 {%- endif -%}
 
 <div class="resume-actions no-print">
-  <button type="button" class="resume-btn resume-btn-primary" onclick="window.print()"><i class="fa fa-print" aria-hidden="true"></i>&nbsp;{{ t_print }}</button>
+  <button type="button" class="resume-btn resume-btn-primary" data-analytics-event="resume_pdf_click" onclick="window.print()"><i class="fa fa-print" aria-hidden="true"></i>&nbsp;{{ t_print }}</button>
   <a class="resume-btn" href="{{ site.baseurl }}{{ other_url }}"><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;{{ t_switch }}</a>
 </div>
 
