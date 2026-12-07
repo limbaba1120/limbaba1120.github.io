@@ -1,6 +1,6 @@
 ---
 profile:
-  name: Geonwoo Lim
+  name: Keonwoo Lim
   title: Backend Engineer
   photo: "/assets/img/default/profile.JPG"
   summary: |
@@ -139,7 +139,7 @@ education:
   period: 2024.07 - 2025.01
   notes: Full-cycle experience across planning, build, deployment, and operations
 - school: Kyonggi University
-  degree: B.S. in Computer Science
+  degree: B.S. in Computer Engineering
   period: 2019.03 - 2025.02
   notes: CES 2024 · Singapore SW Project · Purdue University SW Program
 - school: American School of Warsaw
