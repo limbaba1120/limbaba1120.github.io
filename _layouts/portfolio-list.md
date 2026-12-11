@@ -77,7 +77,11 @@ layout: default
     </div>
     {% include portfolio-profile.html %}
     <div class="portfolio-hero-actions no-print">
-      <button type="button" class="portfolio-pill" data-analytics-event="portfolio_pdf_click" onclick="window.print()"><i class="fa fa-print" aria-hidden="true"></i>&nbsp;{{ t_print }}</button>
+      {% if lng == 'ko' %}
+        <a class="portfolio-pill" data-analytics-event="portfolio_pdf_click" href="{{ '/assets/files/portfolio.ko.pdf' | relative_url }}" download="임건우_포트폴리오.pdf"><i class="fa fa-download" aria-hidden="true"></i>&nbsp;PDF 다운로드</a>
+      {% else %}
+        <button type="button" class="portfolio-pill" data-analytics-event="portfolio_pdf_click" onclick="window.print()"><i class="fa fa-print" aria-hidden="true"></i>&nbsp;{{ t_print }}</button>
+      {% endif %}
       <a class="portfolio-pill" href="{{ site.baseurl }}{{ resume_url }}"><i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;{{ t_resume }}</a>
       <a class="portfolio-pill portfolio-pill-ghost" href="{{ site.baseurl }}{{ other_url }}"><i class="fa fa-globe" aria-hidden="true"></i>&nbsp;{{ t_switch }}</a>
     </div>
