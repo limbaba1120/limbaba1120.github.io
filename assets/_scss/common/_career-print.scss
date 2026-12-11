@@ -84,22 +84,22 @@
   .portfolio-page .portfolio-toc-title small { font-size: 9pt; line-height: 1.5; }
   .portfolio-page .portfolio-toc-period { font-size: 8pt; }
   .portfolio-page .portfolio-block { margin: 0; padding: 0; border: 0; }
-  .portfolio-page .portfolio-block-head { break-after: avoid; margin-bottom: 4mm; }
+  .portfolio-page .portfolio-block-head { break-after: avoid; margin-bottom: 2mm; }
   .portfolio-page .portfolio-block-num { font-size: 9pt; margin: 0 0 1mm; }
-  .portfolio-page .portfolio-block-title { line-height: 1.35; margin: 2mm 0 3mm; }
+  .portfolio-page .portfolio-block-title { line-height: 1.35; margin: 1mm 0 2mm; }
   .portfolio-page .portfolio-block-tagrow { display: block; }
   .portfolio-page .portfolio-block-links { margin: 2mm 0 0; padding: 0; }
-  .portfolio-page .portfolio-block-hero { margin: 0 0 4mm; }
-  .portfolio-page .portfolio-block-hero img { display: block; width: auto; max-width: 100%; height: auto; max-height: 48mm; margin: auto; padding: 0; border: 0; box-shadow: none; }
+  .portfolio-page .portfolio-block-hero { margin: 0 0 2mm; }
+  .portfolio-page .portfolio-block-hero img { display: block; width: auto; max-width: 100%; height: auto; max-height: 34mm; margin: auto; padding: 0; border: 0; box-shadow: none; }
   .portfolio-page .portfolio-block-body.markdown-style {
-    h2 { margin: 6mm 0 3mm; padding-bottom: 2mm; break-after: avoid; }
-    h3 { margin: 4mm 0 2mm; break-after: avoid; }
-    p, li, li p { font-size: 10pt; line-height: 1.65; overflow-wrap: anywhere; }
-    p { margin: 0 0 3mm; }
-    ul, ol { margin-top: 2mm; margin-bottom: 3mm; }
-    li { margin-bottom: 1.5mm; }
+    h2 { margin: 3mm 0 1.5mm; padding-bottom: 1mm; break-after: avoid; }
+    h3 { margin: 2.5mm 0 1mm; break-after: avoid; }
+    p, li, li p { font-size: 10pt; line-height: 1.48; overflow-wrap: anywhere; }
+    p { margin: 0 0 1mm; }
+    ul, ol { margin-top: 1mm; margin-bottom: 1.5mm; }
+    li { margin-bottom: 1mm; }
     code { font-size: 9pt; white-space: normal; overflow-wrap: anywhere; }
-    pre { white-space: pre-wrap; overflow: visible; }
+    pre { margin-block: 1.5mm; padding-block: 1.5mm; white-space: pre-wrap; overflow: visible; }
     .pf-contrib, .pf-trouble, .pf-reflection { break-inside: auto; }
     .pf-contrib h3 { padding-left: 8mm; }
     .pf-contrib h3::before { font-size: 8pt; }
