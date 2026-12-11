@@ -98,10 +98,12 @@ $career-line: #e2e8ed;
   code { font-family: inherit; font-size: .93em; font-weight: 400; padding: 0; border: 0; background: transparent; color: #356469; }
   pre { font-size: 12px; line-height: 1.7; border-radius: 6px; }
   pre code { font-family: "SFMono-Regular", Consolas, monospace; font-size: inherit; color: inherit; white-space: pre; }
-  .pf-contrib h3 { padding-left: 34px; }
+  .pf-contrib > h3 { margin: 20px 0 8px; padding-left: 34px; }
   .pf-contrib h3::before { font-family: $career-font; font-size: 11px; background: transparent; color: $career-accent; padding: 0; }
   .pf-contrib h3 + p { margin-left: 34px; }
-  .pf-contrib ul { margin-left: 34px; }
+  .pf-contrib > ul { margin-bottom: 15px; margin-left: 34px; }
+  .pf-contrib > ul > li { margin-bottom: 4px; }
+  .pf-contrib > ul > li:last-child { margin-bottom: 0; }
   .pf-trouble { border-left: 2px solid #cbdcde; padding-left: 20px; }
   .pf-trouble h3 { border: 0; padding-left: 0; }
   table th, table td { font-size: 13px; line-height: 1.7; }
