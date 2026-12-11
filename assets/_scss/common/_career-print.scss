@@ -83,7 +83,8 @@
   .portfolio-page .portfolio-toc-title { font-size: 11pt; }
   .portfolio-page .portfolio-toc-title small { font-size: 9pt; line-height: 1.5; }
   .portfolio-page .portfolio-toc-period { font-size: 8pt; }
-  .portfolio-page .portfolio-block { margin: 0; padding: 0; border: 0; }
+  @page project { size: A4; margin: 10mm 14mm 11mm; }
+  .portfolio-page .portfolio-block { page: project; margin: 0; padding: 0; border: 0; }
   .portfolio-page .portfolio-block-head { break-after: avoid; margin-bottom: 2mm; }
   .portfolio-page .portfolio-block-num { font-size: 9pt; margin: 0 0 1mm; }
   .portfolio-page .portfolio-block-title { line-height: 1.35; margin: 1mm 0 2mm; }
@@ -101,10 +102,13 @@
     code { font-size: 9pt; white-space: normal; overflow-wrap: anywhere; }
     pre { margin-block: 1.5mm; padding-block: 1.5mm; white-space: pre-wrap; overflow: visible; }
     .pf-contrib, .pf-trouble, .pf-reflection { break-inside: auto; }
-    ul > li { list-style: disc outside; margin-bottom: 1.3mm; }
-    ul > li::before { content: none; }
+    ul > li { list-style: none; position: relative; margin-bottom: 1.9mm; }
+    ul > li::before {
+      content: "•"; font: bold 11pt/1 Arial, sans-serif; color: #233440;
+      position: absolute; left: -3.5mm; top: .6mm; width: auto; height: auto; background: none;
+    }
     .pf-contrib > ul { margin-left: 6mm; }
-    .pf-contrib > h3 { margin: 3.3mm 0 1.8mm; }
+    .pf-contrib > h3 { margin: 3.8mm 0 2.2mm; }
     .pf-contrib h3 { padding-left: 8mm; }
     .pf-contrib h3::before { font-size: 8pt; }
     .pf-contrib h3 + p { margin-left: 0; }
